@@ -1,6 +1,6 @@
 ### Cloning the repo
 
-### Setup test environment
+### Setup a test environment
 
 ### Develop & testing
 
