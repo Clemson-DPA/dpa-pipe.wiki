@@ -1,7 +1,7 @@
-# Cloning the repo
+### Cloning the repo
 
-# Setup test environment
+### Setup test environment
 
-# Develop & testing
+### Develop & testing
 
-# Submitting changes
+### Submitting changes
